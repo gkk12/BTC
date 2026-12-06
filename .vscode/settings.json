@@ -1,0 +1,4 @@
+{
+  "python.defaultInterpreterPath": "/Users/gauthamkamath/Desktop/SnowflakeDBTUdemy/DBT/dbt-core/BTC/.venv/bin/python",
+  "dbt.dbtIntegration": "core"
+}
